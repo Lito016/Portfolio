@@ -40,3 +40,7 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# prime agent ledger: records per-call input_summary (truncated agent prompts)
+# and local absolute paths, and is appended to continuously. Kept local only.
+prime/agent-ledger.jsonl
