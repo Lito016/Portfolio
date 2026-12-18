@@ -1,11 +1,14 @@
-// One-off: render /resume to resume.pdf using cached Playwright Chromium.
+// One-off: render the resume route to public/resume.pdf using cached Playwright Chromium.
 // Run: node scripts/render-resume-pdf.mjs  (dev server must be up on :3000)
+// Note: the single-page rebuild retired /resume as a route, so this only produces a
+// fresh PDF if that route is restored or RESUME_URL points at an equivalent page.
+// The committed public/resume.pdf stays downloadable at /resume.pdf meanwhile.
 import { chromium } from 'playwright-core';
 
 const EXECUTABLE =
   '/home/manolito/.cache/ms-playwright/chromium-1243/chrome-linux64/chrome';
 const PAGE_URL = process.env.RESUME_URL ?? 'http://localhost:3000/resume';
-const OUT = new URL('../resume.pdf', import.meta.url).pathname;
+const OUT = new URL('../public/resume.pdf', import.meta.url).pathname;
 
 const browser = await chromium.launch({
   executablePath: EXECUTABLE,
