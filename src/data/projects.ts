@@ -94,7 +94,7 @@ export const hostedProjects: HostedProject[] = [
     tags: ['TypeScript', 'MCP', 'AI', 'Tooling'],
     category: 'ai-developer-tools',
     highlights: [
-      'stdio-based MCP server exposing 49 tools',
+      'stdio-based MCP server exposing 100 tools',
       'BM25 smart retrieval over a local markdown vault',
       'Conflict detection and memory consolidation',
       'Persistent memory layer with 16 memory types and lifecycle state machines',
@@ -110,11 +110,11 @@ export const hostedProjects: HostedProject[] = [
       users:
         'Developers running MCP-capable AI assistants who need durable, searchable project knowledge stored locally.',
       solution:
-        'A TypeScript MCP server with a persistent memory intelligence layer featuring 16 memory types, lifecycle state machines, secret detection, and project-scoped isolation, fronted by 49 vault tools with BM25 retrieval, conflict detection, memory consolidation, and checkpoint-based context reconstruction.',
+        'A TypeScript MCP server with a persistent memory intelligence layer featuring 16 memory types, lifecycle state machines, secret detection, and project-scoped isolation, fronted by 100 vault tools with BM25 retrieval, conflict detection, memory consolidation, and checkpoint-based context reconstruction.',
       workflow: [
         { id: 'q-agent', label: 'AI Coding Agent', detail: 'Claude / agent runtime' },
         { id: 'q-client', label: 'MCP Client' },
-        { id: 'q-server', label: 'Quill MCP', detail: 'stdio · 49 tools' },
+        { id: 'q-server', label: 'Quill MCP', detail: 'stdio · 100 tools' },
         { id: 'q-retrieval', label: 'Retrieval Engine', detail: 'BM25 smart retrieval' },
         { id: 'q-memory', label: 'Memory Layer', detail: '16 memory types' },
         { id: 'q-vault', label: 'Markdown Vault' },
@@ -131,7 +131,7 @@ export const hostedProjects: HostedProject[] = [
           label: 'MCP Server',
           nodes: [
             { id: 'q-s1', label: 'Quill MCP (stdio)', detail: 'TypeScript' },
-            { id: 'q-s2', label: 'Vault Operations', detail: '49 tools' },
+            { id: 'q-s2', label: 'Vault Operations', detail: '100 tools' },
           ],
         },
         {
@@ -178,7 +178,7 @@ export const hostedProjects: HostedProject[] = [
         'Notes are stored as markdown files in a local vault; structured memory is kept in 16 memory types with project-scoped isolation.',
       security: 'Secret detection scans content before it enters the memory layer; isolation keeps project scope private.',
       metrics: [
-        { value: '49', label: 'MCP tools', source: 'W2' },
+        { value: '100', label: 'MCP tools', source: 'W2' },
         { value: '16', label: 'memory types', source: 'W3' },
       ],
       screenshots: ['/project-quill-mcp.png'],
@@ -376,14 +376,14 @@ export const hostedProjects: HostedProject[] = [
     description: 'Recipe and meal planning management application.',
     url: 'https://dish-manager-prototype.pages.dev/',
     image: '/project-dish-manager.png',
-    tags: ['React', 'Full-Stack', 'Meal Planning'],
+    tags: ['React', 'Local-First', 'Meal Planning'],
     category: 'business-systems',
     highlights: [],
     links: [{ label: 'Live Demo', url: 'https://dish-manager-prototype.pages.dev/' }],
   },
   {
     slug: 'ai-saas-landing',
-    name: 'AI SaaS Landing Page',
+    name: 'NeuralAI SaaS Landing',
     featured: false,
     description:
       'Landing page for an AI-powered intelligence platform: autonomous agents and predictive analytics presented with a focused conversion narrative.',

@@ -76,7 +76,7 @@ test('every metric fact is whitelist-traceable: W-id exists in the whitelist and
 
 test('numeric tokens in visible project copy are all whitelist-mapped (no invented numbers)', () => {
   // Every numeric token in rendered copy must map to a whitelist id (R-5 conformance grep).
-  const ALLOWED = new Map([['49', 'W2'], ['16', 'W3'], ['19', 'W27'], ['20', 'W27'], ['5', 'W27'], ['6', 'W27'], ['4', 'W27']]);
+  const ALLOWED = new Map([['100', 'W2'], ['16', 'W3'], ['19', 'W27'], ['20', 'W27'], ['5', 'W27'], ['6', 'W27'], ['4', 'W27']]);
   const corpus: string[] = [];
   const collect = (s: string | undefined) => {
     if (s) corpus.push(s);

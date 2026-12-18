@@ -4,7 +4,7 @@ Rule: any metric, external URL, or hard technical claim rendered on the portfoli
 
 ## Quill MCP — sources: existing `src/data/projects.ts:18-27` (owner-authored), public repo
 - W1 url https://github.com/Lito016/quill-mcp (verified reachable 2026-09-23 via api.github.com/repos/Lito016/quill-mcp)
-- W2 metric "49 MCP tools" (projects.ts approach text)
+- W2 metric "100 MCP tools" (re-verified 2026-12-18: raw README.md "What This Is" states **100 tools**; src/index.ts on main carries 101 `server.tool(`/`registerTool(` sites. Supersedes the earlier "49" claim, which traced only to projects.ts itself. Note the repo README's own src/ tree comment still says "75 tools" — stale, not used.)
 - W3 metric "16 memory types" (projects.ts solution text)
 - W4 claims: stdio MCP server; BM25 retrieval; conflict detection; memory consolidation; checkpoint-based context reconstruction; lifecycle state machines; secret detection; project-scoped isolation; TypeScript; markdown vault storage
 
@@ -48,10 +48,10 @@ Rule: any metric, external URL, or hard technical claim rendered on the portfoli
 - W16 claims: TypeScript; university management system. Nothing further until owner enriches.
 
 ## Dish Manager — projects.ts:56-60
-- W17 url https://dish-manager-prototype.pages.dev/ (verify 200 at Build); tags React/Full-Stack/Meal Planning; description "Recipe and meal planning management application." (Other Projects tier)
+- W17 url https://dish-manager-prototype.pages.dev/ (verify 200 at Build); tags React/Local-First/Meal Planning; description "Recipe and meal planning management application." (Other Projects tier). Local-First verified 2026-12-18: demo ships a Vite bundle (assets/index-*.js) whose only persistence is `indexedDB`, i.e. no server tier — so Full-Stack was dropped
 
-## AI SaaS Landing — projects.ts:43-53
-- W18 url https://ai-saas-landing.pages.dev/ (verify 200 at Build); Next.js/SaaS landing tier: Other
+## NeuralAI SaaS Landing — projects.ts:43-53
+- W18 url https://ai-saas-landing.pages.dev/ (verify 200 at Build); Next.js/SaaS landing tier: Other. Display name "NeuralAI SaaS Landing" verified 2026-12-18 — the deployed page renders the NeuralAI wordmark
 
 ## Site-wide
 - W19 github https://github.com/Lito016 (siteConfig) · email manolitoalmadenjr@gmail.com · linkedin per siteConfig · canonical https://portfolio-8af.pages.dev
