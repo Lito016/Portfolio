@@ -301,6 +301,15 @@ header {
   }
 }
 
+/* Showcase links are inline text links, which collapse to a ~20px tap box and
+   miss both WCAG 2.2 AA (24x24) and the min-h-11 floor the header, contact and
+   footer links already honour. */
+.showcase-link {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+}
+
 /* Hover law (REQ-10): preview scale <=1.03, eased <=300ms, fine pointers only. */
 @media (hover: hover) and (pointer: fine) {
   .showcase-frame:hover,

@@ -35,7 +35,7 @@ export function Header() {
       >
         <Link
           href="/"
-          className="font-mono text-[13px] font-semibold uppercase tracking-[0.08em] text-[var(--ink)]"
+          className="inline-flex min-h-11 items-center font-mono text-[13px] font-semibold uppercase tracking-[0.08em] text-[var(--ink)]"
         >
           {siteConfig.displayName}
         </Link>
