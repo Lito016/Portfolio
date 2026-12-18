@@ -189,10 +189,10 @@ export const hostedProjects: HostedProject[] = [
     name: 'Barangay Digital Portal',
     featured: true,
     description:
-      'Full-stack barangay service platform: document requests with real-time status tracking, resident and household management, payments, complaints, and announcements.',
+      'Barangay service platform: document requests with status tracking, resident and household records, payments and complaints — Laravel and Inertia; the live build is a front-end prototype.',
     url: 'https://barangay-prototype.pages.dev/',
     image: '/project-barangay.png',
-    tags: ['React', 'Inertia.js', 'Laravel', 'MySQL', 'Full-Stack', 'Government'],
+    tags: ['React', 'Inertia.js', 'Laravel', 'Eloquent', 'Full-Stack', 'Government'],
     category: 'business-systems',
     highlights: [
       'Document request lifecycle with visible status workflow',
@@ -214,7 +214,7 @@ export const hostedProjects: HostedProject[] = [
         { id: 'b-1', label: 'Resident', detail: 'React interface' },
         { id: 'b-2', label: 'Inertia.js', detail: 'app shell' },
         { id: 'b-3', label: 'Laravel', detail: 'server' },
-        { id: 'b-4', label: 'MySQL', detail: 'data' },
+        { id: 'b-4', label: 'Eloquent', detail: 'data' },
         { id: 'b-5', label: 'Integrations', detail: 'Payments, Realtime, Email' },
       ],
       architecture: [
@@ -241,7 +241,7 @@ export const hostedProjects: HostedProject[] = [
           nodes: [
             { id: 'b-p1', label: 'React + Inertia.js' },
             { id: 'b-p2', label: 'Laravel' },
-            { id: 'b-p3', label: 'MySQL' },
+            { id: 'b-p3', label: 'Eloquent' },
             { id: 'b-p4', label: 'Realtime Updates' },
           ],
         },
@@ -260,7 +260,7 @@ export const hostedProjects: HostedProject[] = [
         },
       ],
       dataDesign:
-        'Relational records for residents, households, document requests, payments, complaints, and announcements in MySQL.',
+        'Relational records for residents, households, document requests, payments, complaints, and announcements behind Eloquent models.',
       metrics: [],
       screenshots: ['/project-barangay.png'],
     },
