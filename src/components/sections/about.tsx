@@ -29,7 +29,7 @@ export function About() {
             <ScrollHeading delay={60}>
               <h2
                 id="about-heading"
-                className="mt-4 font-medium leading-[0.9] tracking-[-0.03em] text-[var(--ink)] text-[clamp(2.5rem,7vw,7rem)]"
+                className="mt-4 font-medium leading-[0.9] tracking-[-0.03em] text-[var(--ink)] text-[clamp(2.5rem,5vw,4.5rem)]"
               >
                 AI Solution Developer.
                 <br />
