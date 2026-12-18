@@ -265,6 +265,42 @@ header {
   background: var(--surface-sunk);
 }
 
+/* Odd featured counts: the trailing card spans its row as a horizontal spread
+   (media left, copy right) so a 2-up grid never leaves an empty cell, then
+   collapses back to a stacked card once the grid is wide enough for 3-up.
+   Unlayered on purpose — it has to outrank the base .showcase-media frame. */
+@media (min-width: 768px) {
+  .showcase-wide {
+    grid-column: span 2;
+  }
+
+  .showcase-wide .showcase-frame {
+    flex-direction: row;
+  }
+
+  .showcase-wide .showcase-media {
+    aspect-ratio: auto;
+    flex: 0 0 46%;
+    min-height: 220px;
+  }
+}
+
+@media (min-width: 1280px) {
+  .showcase-wide {
+    grid-column: span 1;
+  }
+
+  .showcase-wide .showcase-frame {
+    flex-direction: column;
+  }
+
+  .showcase-wide .showcase-media {
+    aspect-ratio: 16 / 10;
+    flex: 0 0 auto;
+    min-height: 0;
+  }
+}
+
 /* Hover law (REQ-10): preview scale <=1.03, eased <=300ms, fine pointers only. */
 @media (hover: hover) and (pointer: fine) {
   .showcase-frame:hover,

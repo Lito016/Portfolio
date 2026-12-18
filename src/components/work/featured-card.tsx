@@ -8,10 +8,22 @@ import {
   ShowcaseTech,
 } from '@/components/work/showcase-ui';
 
-/** Compact featured card (2x2 grid): media frame + index law + copy + links. */
-export function FeaturedCard({ project, index }: { project: FeaturedProject; index: number }) {
+/**
+ * Compact featured card: media frame + index law + copy + links. `wide` marks
+ * the trailing card of an odd featured count, which spans its row as a
+ * horizontal spread on medium bands (layout lives in .showcase-wide).
+ */
+export function FeaturedCard({
+  project,
+  index,
+  wide = false,
+}: {
+  project: FeaturedProject;
+  index: number;
+  wide?: boolean;
+}) {
   return (
-    <Reveal>
+    <Reveal className={wide ? 'showcase-wide' : undefined}>
       <article
         data-showcase="featured-card"
         data-slug={project.slug}
@@ -28,7 +40,7 @@ export function FeaturedCard({ project, index }: { project: FeaturedProject; ind
           </div>
           <h3
             id={`work-${project.slug}`}
-            className="text-[22px] font-medium tracking-[-0.02em] text-[var(--ink)]"
+            className="font-medium tracking-[-0.02em] text-[clamp(1.125rem,0.94rem+0.5vw,1.375rem)] text-[var(--ink)]"
           >
             {project.name}
           </h3>

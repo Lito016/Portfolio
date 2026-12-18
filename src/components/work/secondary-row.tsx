@@ -20,7 +20,9 @@ export function SecondaryRow({ items }: { items: OtherProject[] }) {
                 <span className="text-[17px] font-medium tracking-[-0.01em] text-[var(--ink)]">
                   {project.name}
                 </span>
-                <span className="label-mono ml-3 align-middle">{categoryLabels[project.category]}</span>
+                {/* Own line until the name column is wide enough, so the label
+                    never breaks mid-phrase ("BUSINESS & / MANAGEMENT SYSTEMS"). */}
+                <span className="label-mono mt-1.5 block whitespace-nowrap lg:ml-3 lg:inline lg:mt-0">{categoryLabels[project.category]}</span>
               </div>
               <p className="max-w-[56ch] text-[14px] leading-relaxed text-[var(--ink-muted)]">
                 {project.description}
